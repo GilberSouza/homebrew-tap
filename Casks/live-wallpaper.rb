@@ -1,6 +1,6 @@
 cask "live-wallpaper" do
-  version "20261211-2026"
-  sha256 "34dfab0eab03fd373dd80b21c0c9059af24cc3f783f5d6049a8f3c8255ee8ccc"
+  version "20261211-2043"
+  sha256 "6fb8c24912ba2adc511149de9f403fbb8f11b56e987e0dc44aa4d851c0d12c54"
 
   url "https://github.com/GilberSouza/homebrew-tap/releases/download/v#{version}/LiveWallpaper-#{version}.dmg"
   name "LiveWallpaper"
