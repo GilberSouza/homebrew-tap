@@ -7,14 +7,13 @@ cask "live-wallpaper" do
   desc "Toca um vídeo como wallpaper da área de trabalho (app de barra de menus)"
   homepage "https://github.com/GilberSouza/homebrew-tap"
 
-  depends_on macos: ">= :golden_gate"
+  depends_on macos: :golden_gate
 
   app "LiveWallpaper.app"
 
   # App sem notarização (assinatura ad hoc): tira a quarentena para abrir sem bloqueio do Gatekeeper.
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args: ["-dr", "com.apple.quarantine", "#{appdir}/LiveWallpaper.app"]
+  postflight_steps do
+    run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "#{appdir}/LiveWallpaper.app"]
   end
 
   zap trash: [
