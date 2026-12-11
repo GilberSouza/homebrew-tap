@@ -13,7 +13,7 @@ cask "live-wallpaper" do
 
   # App sem notarização (assinatura ad hoc): tira a quarentena para abrir sem bloqueio do Gatekeeper.
   postflight_steps do
-    run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "#{appdir}/LiveWallpaper.app"]
+    run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{appdir}}/LiveWallpaper.app"]
   end
 
   zap trash: [
